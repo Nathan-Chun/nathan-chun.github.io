@@ -117,6 +117,32 @@ h1 {
   width: 12em;
 }
 
+@media (max-width: 700px) {
+  #main {
+    width: calc(100% - 2em);
+  }
+
+  #intro {
+    flex-direction: column;
+  }
+
+  #intro-text {
+    width: auto;
+  }
+
+  #intro-image {
+    width: min(100%, 20em);
+    height: 20em;
+    margin: 2em auto 0;
+  }
+
+  #intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
 /**************************************************/
 /* Section buttons. */
 
