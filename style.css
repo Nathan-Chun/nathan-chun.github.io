@@ -109,8 +109,8 @@ h1 {
 
 #intro-image {
   position: relative;
-  min-width: 0;
-  height: 14em;
+  width: min(100%, 20em);
+  height: 20em;
   align-self: center;
   overflow: hidden;
   border-radius: 0.5em;
