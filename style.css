@@ -108,19 +108,21 @@ h1 {
 }
 
 #intro-image {
-  position: relative;
-  width: min(100%, 20em);
-  height: 20em;
+  margin: 0;
   align-self: center;
+  width: 12em;
+  height: 14em;
+  float: left;
   overflow: hidden;
   border-radius: 0.5em;
 }
 
 #intro-image img {
-  position: absolute;
-  inset: 0;
-  display: block;
-  width: 100%;
+  border-radius: inherit;
+  /* position: absolute; */
+  /* inset: 0; */
+  /* display: block; */
+  width: 12em;
   height: 100%;
   object-fit: cover;
   object-position: center;
@@ -130,6 +132,25 @@ h1 {
   #intro {
     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
     gap: 1em;
+  }
+
+  #intro {
+    flex-direction: column;
+  }
+
+  #intro-text {
+    width: auto;
+  }
+
+  #intro-image {
+    width: min(100%, 20em);
+    height: 20em;
+  }
+
+  #intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
 }
 
